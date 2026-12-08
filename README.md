@@ -4,7 +4,7 @@ This project focuses on Exploratory Data Analysis (EDA) and data visualization o
 The aim is to explore paterns and relationships between social media usage, sleep duration, physical activity, academic performance, stress, anxiety, addiction and depression related labels.
 ## Tools and Technologies;
 Python 
-Googlr Colab
+Google Colab
 Pandas
 Numpy
 Matplotib
